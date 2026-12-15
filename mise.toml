@@ -1,0 +1,4 @@
+# The tools the checks run with, at the versions this repository's own
+# files ask for; forthway init added it.
+[tools]
+uv = "0.13.15"
