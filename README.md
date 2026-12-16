@@ -10,6 +10,8 @@ sensible defaults out of the box.
 Click supports the Python versions listed in `requires-python` in
 `pyproject.toml`.
 
+See `CHANGES.md` for what changed in each release.
+
 It aims to make the process of writing command line tools quick and fun
 while also preventing any frustration caused by the inability to
 implement an intended CLI API.
