@@ -54,6 +54,15 @@ Hello, Click!
 Run the test suite with uv: `uv run pytest`.
 
 
+## Getting help
+
+Read the [documentation](https://click.palletsprojects.com/) for guides
+and the API reference. For questions, ask in the Pallets
+[Discord chat](https://discord.gg/pallets). To report a bug or request a
+feature, open an issue on the
+[issue tracker](https://github.com/pallets/click/issues/).
+
+
 ## Donate
 
 The Pallets organization develops and supports Click and other popular
