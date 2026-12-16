@@ -69,6 +69,11 @@ Click supports Python 3.11 and newer, as set by
 `requires-python = ">=3.11"` in `pyproject.toml`.
 
 
+## Shell completion
+
+Shell completion is documented in [docs/shell-completion.md](docs/shell-completion.md).
+
+
 ## Donate
 
 The Pallets organization develops and supports Click and other popular
