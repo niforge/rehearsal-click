@@ -49,6 +49,11 @@ Hello, Click!
 ```
 
 
+## Running the tests
+
+Run the test suite with uv: `uv run pytest`.
+
+
 ## Donate
 
 The Pallets organization develops and supports Click and other popular
