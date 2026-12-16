@@ -72,3 +72,8 @@ questions, and making PRs.
 [contrib]: https://palletsprojects.com/contributing/
 
 Changes to this repository come through Forthway, which takes each issue labelled `ready` to a pull request; its settings are in `.factory/profile.yaml`.
+
+
+## Links
+
+-   Changes: [CHANGES.md](CHANGES.md)
