@@ -63,6 +63,12 @@ feature, open an issue on the
 [issue tracker](https://github.com/pallets/click/issues/).
 
 
+## Supported Python versions
+
+Click supports Python 3.11 and newer, as set by
+`requires-python = ">=3.11"` in `pyproject.toml`.
+
+
 ## Donate
 
 The Pallets organization develops and supports Click and other popular
