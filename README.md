@@ -52,6 +52,7 @@ Hello, Click!
 ## Running the tests
 
 Run the test suite with uv: `uv run pytest`.
+The `tests` dependency group is installed by default with uv.
 
 
 ## Getting help
