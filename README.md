@@ -23,7 +23,7 @@ Click in three points:
 -   Supports lazy loading of subcommands at runtime
 
 
-## A Simple Example
+## Quick Example
 
 ```python
 import click
