@@ -109,6 +109,12 @@ def test_styling(styles, codes, text):
     assert click.unstyle(styled) == text
 
 
+def test_style_reset():
+    # Literal codes on purpose: a change to the reset constant must fail here.
+    assert click.style("x", fg="red") == "\x1b[31mx\x1b[0m"
+    assert click.style("x", fg="red", reset=False) == "\x1b[31mx"
+
+
 @pytest.mark.parametrize("param", ["fg", "bg"])
 @pytest.mark.parametrize(
     "value",
